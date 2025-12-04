@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>QUETZAL - Galería</title>
+  <link rel="stylesheet" href="./CSS/Quetzal.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="https://i.pinimg.com/originals/e9/15/d5/e915d5e1b64ae7f7adeac5fd56896910.jpg" alt="logo" class="logo">
+        <span class="site-title">QUET<span class="accent">ZAL</span></span>
+      </div>
+      <nav class="main-nav" aria-label="Menú">
+        <ul class="menu">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="Quienes.html">Quiénes somos</a></li>
+          <li><a href="Productos.html">Productos</a></li>
+          <li><a href="Galeria.html" aria-current="page">Galería</a></li>
+          <li><a href="Contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="gallery">
+      <h1>Galería interactiva</h1>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">Todo</button>
+        <button class="filter-btn" data-filter="ropa">Ropa</button>
+        <button class="filter-btn" data-filter="accesorio">Accesorios</button>
+      </div>
+
+      <div class="gallery-grid" id="gallery-grid">
+        <figure class="gallery-item" data-category="ropa">
+          <img src="./IMAGENES/conjunto.jpg" alt="conjunto">
+        </figure>
+        <figure class="gallery-item" data-category="accesorio">
+          <img src="./IMAGENES/Aretes.jpg" alt="Aretes">
+        </figure>
+        <figure class="gallery-item" data-category="ropa">
+          <img src="./IMAGENES/vestido.jpg" alt="vestido">
+        </figure>
+        <figure class="gallery-item" data-category="accesorio">
+          <img src="./IMAGENES/collar.jpg" alt="collar">
+        </figure>
+      </div>
+
+      <div id="lightbox" class="lightbox" aria-hidden="true">
+        <button id="close-lightbox" class="modal-close">✕</button>
+        <img id="lightbox-img" src="" alt="">
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 QUETZAL.</p>
+    </div>
+  </footer>
+
+  <script src="./JS/Quetzal.js"></script>
+</body>
+</html>

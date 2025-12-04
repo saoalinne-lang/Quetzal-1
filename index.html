@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>QUETZAL - Inicio</title>
+  <link rel="stylesheet" href="./CSS/Quetzal.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="https://i.pinimg.com/originals/e9/15/d5/e915d5e1b64ae7f7adeac5fd56896910.jpg" alt="logo" class="logo">
+        <span class="site-title">QUET<span class="accent">ZAL</span></span>
+      </div>
+
+      <nav class="main-nav" aria-label="Menú principal">
+        <button id="menu-toggle" class="menu-toggle" aria-expanded="false">☰</button>
+        <ul id="menu" class="menu">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="Quienes.html">Quiénes somos</a></li>
+          <li><a href="Productos.html">Productos</a></li>
+          <li><a href="Galeria.html">Galería</a></li>
+          <li><a href="Contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="actions">
+        <button id="theme-toggle" class="icon-btn" title="Cambiar tema">🌙</button>
+        <button id="open-calculator" class="btn small">Calculadora</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-left">
+        <h1>Moda que inspira</h1>
+        <p class="lead">Ropa y accesorios para mujeres que buscan expresar su estilo con color y libertad. </p>
+        <a href="Productos.html" class="btn">Ver catálogo</a>
+      </div>
+
+      <div class="hero-carrusel" aria-hidden="false">
+        <div class="carrusel" id="carrusel">
+
+          <div class="carrusel-track">
+
+            <figure class="carrusel-item"><img src="./IMAGENES/abrigo1.jpg" alt="Abrigo"></figure>
+            <figure class="carrusel-item"><img src="./IMAGENES/blusa1.jpg" alt="Blusa"></figure>
+            <figure class="carrusel-item"><img src="./IMAGENES/pantalo1.jpg" alt="Pantalón"></figure>
+          </div>
+
+          <button class="carrusel-btn prev" aria-label="Anterior"> &#10094; </button>
+          <button class="carrusel-btn next" aria-label="Siguiente"> &#10095; </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="features container">
+      <article class="feature-card">
+        <h3>BLUSAS</h3>
+        <p>Blusa de tela ligera y calientita ideal para combinarlo con cualquier prenda.</p>
+      </article>
+      <article class="feature-card">
+        <h3>ABRIGO</h3>
+        <p>Abrigo térmico de alta calidad, perfecto para el invierno.</p>
+      </article>
+      <article class="feature-card">
+        <h3>PANTALON</h3>
+        <p>Pantalón cómodo y versátil, ideal para el día a día.</p>
+      </article>
+    </section>
+
+    <section class="container list-section">
+      <h2>Lista dinámica de clientes</h2>
+      <p>Cuando envíes el formulario de contacto en la página Contacto, el cliente aparecerá aquí.</p>
+      <ul id="clientes-list" class="clients-list" aria-live="polite"></ul>
+      <button id="limpiar-lista" class="btn ghost">Limpiar lista</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 QUETZAL. Diseño colorido. <a href="quienes.html">Sobre nosotros</a></p>
+    </div>
+  </footer>
+
+  <div id="calc-modal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" id="close-calc">✕</button>
+      <h3>Calculadora</h3>
+      <div class="calc">
+        <input id="calc-display" readonly>
+        <div class="calc-grid">
+          <button data-val="7">7</button><button data-val="8">8</button><button data-val="9">9</button><button data-val="/">÷</button>
+          <button data-val="4">4</button><button data-val="5">5</button><button data-val="6">6</button><button data-val="*">×</button>
+          <button data-val="1">1</button><button data-val="2">2</button><button data-val="3">3</button><button data-val="-">-</button>
+          <button data-val="0">0</button><button data-val=".">.</button><button id="calc-eq">=</button><button data-val="+">+</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./JS/Quetzal.js"></script>
+</body>
+</html>
